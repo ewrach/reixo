@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	"$BaseTexture" 			    "sanctum/research/researcher/badge_curator"
+
+	"$LightWarpTexture"         "sanctum/research/researcher/clothes_wrp2"
+
+	"$Phong"				    "1"
+	"$PhongBoost"               "1"
+	"$PhongExponent"            "300"
+	"$PhongFresnelRanges"	    "[1 1 1]"
+	"$PhongTint" 			    "[.85 .85 1]"
+	"$PhongDisableHalfLambert"  "0"
+	"$PhongAlbedoTint"          "1"
+	"$PhongAlbedoBoost"         "3"
+	"$NormalmapAlphaPhongMask"  "1"
+	"$ForcePhong"				"1"
+}
